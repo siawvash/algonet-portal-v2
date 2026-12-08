@@ -1,0 +1,65 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: [
+    "./index.html",
+    "./src/**/*.{js,ts,jsx,tsx}",
+  ],
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'bg-primary': 'var(--color-bg-primary)',
+        'surface-card': 'var(--color-surface-card)',
+        'surface-nested': 'var(--color-surface-nested)',
+        'surface-muted': 'var(--color-surface-muted)',
+        'surface-hover': 'var(--color-surface-hover)',
+        'border-subtle': 'var(--color-border-subtle)',
+        'border-default': 'var(--color-border-default)',
+        'border-strong': 'var(--color-border-strong)',
+        'border-focus': 'var(--color-border-focus)',
+        'text-primary': 'var(--color-text-primary)',
+        'text-secondary': 'var(--color-text-secondary)',
+        'text-muted': 'var(--color-text-muted)',
+        'text-disabled': 'var(--color-text-disabled)',
+        'text-on-accent': 'var(--color-text-on-accent)',
+        'brand-primary': 'var(--color-brand-primary)',
+        'brand-hover': 'var(--color-brand-hover)',
+        'brand-active': 'var(--color-brand-active)',
+        'semantic-success': 'var(--color-semantic-success)',
+        'semantic-warning': 'var(--color-semantic-warning)',
+        'semantic-error': 'var(--color-semantic-error)',
+        'semantic-info': 'var(--color-semantic-info)',
+      },
+      fontFamily: {
+        sans: ['Vazirmatn', 'Inter', 'system-ui', 'sans-serif'],
+        en: ['Inter', 'Vazirmatn', 'system-ui', 'sans-serif'],
+        mono: ['Vazirmatn', 'Inter', 'ui-monospace', 'monospace'],
+      },
+      borderRadius: {
+        none: '0px',
+        sm: '8px',
+        md: '14px',
+        topbar: '20px',
+        lg: '24px',
+        chrome: '28px',
+        pill: '9999px',
+      },
+      boxShadow: {
+        xs: 'var(--shadow-xs)',
+        sm: 'var(--shadow-sm)',
+        md: 'var(--shadow-md)',
+        lg: 'var(--shadow-lg)',
+        xl: 'var(--shadow-xl)',
+        chrome: 'var(--shadow-chrome)',
+        'active-glass': 'var(--shadow-active-glass)',
+      },
+      transitionTimingFunction: {
+        standard: 'cubic-bezier(0.4, 0, 0.2, 1)',
+      },
+      transitionDuration: {
+        fast: '150ms',
+      },
+    },
+  },
+  plugins: [],
+};
